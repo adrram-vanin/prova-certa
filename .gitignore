@@ -1,0 +1,19 @@
+# Arquivos de operação, não publicar dados de estudantes.
+*.csv
+*.json
+*.jpg
+*.jpeg
+*.png
+*.pdf
+*.zip
+!Prova_Certa_geometria.json
+!assets/logo.png
+!docs/Manual_Tecnico_Prova_Certa.pdf
+!docs/Manual_Tecnico_Prova_Certa_LaTeX.zip
+!docs/Manual_do_Usuario_Prova_Certa.pdf
+!cartoes/Cartao_Resposta_20_Questoes_Codigo_A4_2_Copias.pdf
+!cartoes/Cartao_Resposta_20_Questoes_Codigo_A5.pdf
+!exemplos/estudantes.csv
+!exemplos/cartao_teste_preenchido.png
+.DS_Store
+Thumbs.db

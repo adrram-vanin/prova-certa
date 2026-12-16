@@ -1,0 +1,672 @@
+{
+  "template_id": "ProvaCerta-OMR20-v2",
+  "page": {
+    "width_mm": 148,
+    "height_mm": 210,
+    "coordinate_origin": "top-left",
+    "x_direction": "right",
+    "y_direction": "down"
+  },
+  "markers": {
+    "square_size_mm": 6,
+    "centers": [
+      {
+        "id": "TL",
+        "x_mm": 10,
+        "y_mm": 10
+      },
+      {
+        "id": "TR",
+        "x_mm": 138,
+        "y_mm": 10
+      },
+      {
+        "id": "BR",
+        "x_mm": 138,
+        "y_mm": 200
+      },
+      {
+        "id": "BL",
+        "x_mm": 10,
+        "y_mm": 200
+      }
+    ],
+    "orientation": {
+      "shape": "square",
+      "size_mm": 3,
+      "x_mm": 22,
+      "y_mm": 10
+    }
+  },
+  "bubbles": {
+    "radius_mm": 2.6,
+    "stroke_mm": 0.3,
+    "sample_radius_mm": 1.65
+  },
+  "rectified": {
+    "origin_mm": [
+      10,
+      10
+    ],
+    "width_px": 769,
+    "height_px": 1141,
+    "pixels_per_mm": 6,
+    "mapping": "x_px=(x_mm-10)*6; y_px=(y_mm-10)*6"
+  },
+  "questions": [
+    {
+      "question": 1,
+      "bubbles": [
+        {
+          "option": "A",
+          "x_mm": 25,
+          "y_mm": 76
+        },
+        {
+          "option": "B",
+          "x_mm": 35,
+          "y_mm": 76
+        },
+        {
+          "option": "C",
+          "x_mm": 45,
+          "y_mm": 76
+        },
+        {
+          "option": "D",
+          "x_mm": 55,
+          "y_mm": 76
+        },
+        {
+          "option": "E",
+          "x_mm": 65,
+          "y_mm": 76
+        }
+      ]
+    },
+    {
+      "question": 2,
+      "bubbles": [
+        {
+          "option": "A",
+          "x_mm": 25,
+          "y_mm": 86
+        },
+        {
+          "option": "B",
+          "x_mm": 35,
+          "y_mm": 86
+        },
+        {
+          "option": "C",
+          "x_mm": 45,
+          "y_mm": 86
+        },
+        {
+          "option": "D",
+          "x_mm": 55,
+          "y_mm": 86
+        },
+        {
+          "option": "E",
+          "x_mm": 65,
+          "y_mm": 86
+        }
+      ]
+    },
+    {
+      "question": 3,
+      "bubbles": [
+        {
+          "option": "A",
+          "x_mm": 25,
+          "y_mm": 96
+        },
+        {
+          "option": "B",
+          "x_mm": 35,
+          "y_mm": 96
+        },
+        {
+          "option": "C",
+          "x_mm": 45,
+          "y_mm": 96
+        },
+        {
+          "option": "D",
+          "x_mm": 55,
+          "y_mm": 96
+        },
+        {
+          "option": "E",
+          "x_mm": 65,
+          "y_mm": 96
+        }
+      ]
+    },
+    {
+      "question": 4,
+      "bubbles": [
+        {
+          "option": "A",
+          "x_mm": 25,
+          "y_mm": 106
+        },
+        {
+          "option": "B",
+          "x_mm": 35,
+          "y_mm": 106
+        },
+        {
+          "option": "C",
+          "x_mm": 45,
+          "y_mm": 106
+        },
+        {
+          "option": "D",
+          "x_mm": 55,
+          "y_mm": 106
+        },
+        {
+          "option": "E",
+          "x_mm": 65,
+          "y_mm": 106
+        }
+      ]
+    },
+    {
+      "question": 5,
+      "bubbles": [
+        {
+          "option": "A",
+          "x_mm": 25,
+          "y_mm": 116
+        },
+        {
+          "option": "B",
+          "x_mm": 35,
+          "y_mm": 116
+        },
+        {
+          "option": "C",
+          "x_mm": 45,
+          "y_mm": 116
+        },
+        {
+          "option": "D",
+          "x_mm": 55,
+          "y_mm": 116
+        },
+        {
+          "option": "E",
+          "x_mm": 65,
+          "y_mm": 116
+        }
+      ]
+    },
+    {
+      "question": 6,
+      "bubbles": [
+        {
+          "option": "A",
+          "x_mm": 25,
+          "y_mm": 126
+        },
+        {
+          "option": "B",
+          "x_mm": 35,
+          "y_mm": 126
+        },
+        {
+          "option": "C",
+          "x_mm": 45,
+          "y_mm": 126
+        },
+        {
+          "option": "D",
+          "x_mm": 55,
+          "y_mm": 126
+        },
+        {
+          "option": "E",
+          "x_mm": 65,
+          "y_mm": 126
+        }
+      ]
+    },
+    {
+      "question": 7,
+      "bubbles": [
+        {
+          "option": "A",
+          "x_mm": 25,
+          "y_mm": 136
+        },
+        {
+          "option": "B",
+          "x_mm": 35,
+          "y_mm": 136
+        },
+        {
+          "option": "C",
+          "x_mm": 45,
+          "y_mm": 136
+        },
+        {
+          "option": "D",
+          "x_mm": 55,
+          "y_mm": 136
+        },
+        {
+          "option": "E",
+          "x_mm": 65,
+          "y_mm": 136
+        }
+      ]
+    },
+    {
+      "question": 8,
+      "bubbles": [
+        {
+          "option": "A",
+          "x_mm": 25,
+          "y_mm": 146
+        },
+        {
+          "option": "B",
+          "x_mm": 35,
+          "y_mm": 146
+        },
+        {
+          "option": "C",
+          "x_mm": 45,
+          "y_mm": 146
+        },
+        {
+          "option": "D",
+          "x_mm": 55,
+          "y_mm": 146
+        },
+        {
+          "option": "E",
+          "x_mm": 65,
+          "y_mm": 146
+        }
+      ]
+    },
+    {
+      "question": 9,
+      "bubbles": [
+        {
+          "option": "A",
+          "x_mm": 25,
+          "y_mm": 156
+        },
+        {
+          "option": "B",
+          "x_mm": 35,
+          "y_mm": 156
+        },
+        {
+          "option": "C",
+          "x_mm": 45,
+          "y_mm": 156
+        },
+        {
+          "option": "D",
+          "x_mm": 55,
+          "y_mm": 156
+        },
+        {
+          "option": "E",
+          "x_mm": 65,
+          "y_mm": 156
+        }
+      ]
+    },
+    {
+      "question": 10,
+      "bubbles": [
+        {
+          "option": "A",
+          "x_mm": 25,
+          "y_mm": 166
+        },
+        {
+          "option": "B",
+          "x_mm": 35,
+          "y_mm": 166
+        },
+        {
+          "option": "C",
+          "x_mm": 45,
+          "y_mm": 166
+        },
+        {
+          "option": "D",
+          "x_mm": 55,
+          "y_mm": 166
+        },
+        {
+          "option": "E",
+          "x_mm": 65,
+          "y_mm": 166
+        }
+      ]
+    },
+    {
+      "question": 11,
+      "bubbles": [
+        {
+          "option": "A",
+          "x_mm": 88,
+          "y_mm": 76
+        },
+        {
+          "option": "B",
+          "x_mm": 98,
+          "y_mm": 76
+        },
+        {
+          "option": "C",
+          "x_mm": 108,
+          "y_mm": 76
+        },
+        {
+          "option": "D",
+          "x_mm": 118,
+          "y_mm": 76
+        },
+        {
+          "option": "E",
+          "x_mm": 128,
+          "y_mm": 76
+        }
+      ]
+    },
+    {
+      "question": 12,
+      "bubbles": [
+        {
+          "option": "A",
+          "x_mm": 88,
+          "y_mm": 86
+        },
+        {
+          "option": "B",
+          "x_mm": 98,
+          "y_mm": 86
+        },
+        {
+          "option": "C",
+          "x_mm": 108,
+          "y_mm": 86
+        },
+        {
+          "option": "D",
+          "x_mm": 118,
+          "y_mm": 86
+        },
+        {
+          "option": "E",
+          "x_mm": 128,
+          "y_mm": 86
+        }
+      ]
+    },
+    {
+      "question": 13,
+      "bubbles": [
+        {
+          "option": "A",
+          "x_mm": 88,
+          "y_mm": 96
+        },
+        {
+          "option": "B",
+          "x_mm": 98,
+          "y_mm": 96
+        },
+        {
+          "option": "C",
+          "x_mm": 108,
+          "y_mm": 96
+        },
+        {
+          "option": "D",
+          "x_mm": 118,
+          "y_mm": 96
+        },
+        {
+          "option": "E",
+          "x_mm": 128,
+          "y_mm": 96
+        }
+      ]
+    },
+    {
+      "question": 14,
+      "bubbles": [
+        {
+          "option": "A",
+          "x_mm": 88,
+          "y_mm": 106
+        },
+        {
+          "option": "B",
+          "x_mm": 98,
+          "y_mm": 106
+        },
+        {
+          "option": "C",
+          "x_mm": 108,
+          "y_mm": 106
+        },
+        {
+          "option": "D",
+          "x_mm": 118,
+          "y_mm": 106
+        },
+        {
+          "option": "E",
+          "x_mm": 128,
+          "y_mm": 106
+        }
+      ]
+    },
+    {
+      "question": 15,
+      "bubbles": [
+        {
+          "option": "A",
+          "x_mm": 88,
+          "y_mm": 116
+        },
+        {
+          "option": "B",
+          "x_mm": 98,
+          "y_mm": 116
+        },
+        {
+          "option": "C",
+          "x_mm": 108,
+          "y_mm": 116
+        },
+        {
+          "option": "D",
+          "x_mm": 118,
+          "y_mm": 116
+        },
+        {
+          "option": "E",
+          "x_mm": 128,
+          "y_mm": 116
+        }
+      ]
+    },
+    {
+      "question": 16,
+      "bubbles": [
+        {
+          "option": "A",
+          "x_mm": 88,
+          "y_mm": 126
+        },
+        {
+          "option": "B",
+          "x_mm": 98,
+          "y_mm": 126
+        },
+        {
+          "option": "C",
+          "x_mm": 108,
+          "y_mm": 126
+        },
+        {
+          "option": "D",
+          "x_mm": 118,
+          "y_mm": 126
+        },
+        {
+          "option": "E",
+          "x_mm": 128,
+          "y_mm": 126
+        }
+      ]
+    },
+    {
+      "question": 17,
+      "bubbles": [
+        {
+          "option": "A",
+          "x_mm": 88,
+          "y_mm": 136
+        },
+        {
+          "option": "B",
+          "x_mm": 98,
+          "y_mm": 136
+        },
+        {
+          "option": "C",
+          "x_mm": 108,
+          "y_mm": 136
+        },
+        {
+          "option": "D",
+          "x_mm": 118,
+          "y_mm": 136
+        },
+        {
+          "option": "E",
+          "x_mm": 128,
+          "y_mm": 136
+        }
+      ]
+    },
+    {
+      "question": 18,
+      "bubbles": [
+        {
+          "option": "A",
+          "x_mm": 88,
+          "y_mm": 146
+        },
+        {
+          "option": "B",
+          "x_mm": 98,
+          "y_mm": 146
+        },
+        {
+          "option": "C",
+          "x_mm": 108,
+          "y_mm": 146
+        },
+        {
+          "option": "D",
+          "x_mm": 118,
+          "y_mm": 146
+        },
+        {
+          "option": "E",
+          "x_mm": 128,
+          "y_mm": 146
+        }
+      ]
+    },
+    {
+      "question": 19,
+      "bubbles": [
+        {
+          "option": "A",
+          "x_mm": 88,
+          "y_mm": 156
+        },
+        {
+          "option": "B",
+          "x_mm": 98,
+          "y_mm": 156
+        },
+        {
+          "option": "C",
+          "x_mm": 108,
+          "y_mm": 156
+        },
+        {
+          "option": "D",
+          "x_mm": 118,
+          "y_mm": 156
+        },
+        {
+          "option": "E",
+          "x_mm": 128,
+          "y_mm": 156
+        }
+      ]
+    },
+    {
+      "question": 20,
+      "bubbles": [
+        {
+          "option": "A",
+          "x_mm": 88,
+          "y_mm": 166
+        },
+        {
+          "option": "B",
+          "x_mm": 98,
+          "y_mm": 166
+        },
+        {
+          "option": "C",
+          "x_mm": 108,
+          "y_mm": 166
+        },
+        {
+          "option": "D",
+          "x_mm": 118,
+          "y_mm": 166
+        },
+        {
+          "option": "E",
+          "x_mm": 128,
+          "y_mm": 166
+        }
+      ]
+    }
+  ],
+  "legacy_compatible": [
+    "OMR20-v1"
+  ],
+  "qr": {
+    "x_mm": 103,
+    "y_mm": 172,
+    "size_mm": 28,
+    "quiet_modules": 4,
+    "version": 3,
+    "error_correction": "L",
+    "mask": 0,
+    "format": "PC1:<student_id_12hex>:<exam_id_12hex>:<version>:<check_8hex>",
+    "identity": "Hash de nome/turma e dados de identificação da avaliação. Não é criptografia."
+  }
+}
